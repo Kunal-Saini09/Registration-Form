@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+
+body {
+    background: linear-gradient(to bottom,
+            rgb(88, 180, 255), cyan, white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #fff;
+    padding: 25px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-block-start: 0px;
+    margin-block-end: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 6px;
+    border: 2px solid #858585;
+    border-radius: 8px;
+}
+
+input.invalid {
+    border-color: red;
+}
+
+.radio-group label {
+    margin-right: 15px;
+}
+
+.checkbox label {
+    font-weight: normal;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+.btn {
+    background: linear-gradient(to bottom right,
+            rgb(88, 180, 255), cyan, white);
+    ;
+    width: 100%;
+    padding: 6px;
+    border: 0.5px gray solid;
+    border-radius: 30px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: white;
+    color: black;
+    border: 0.5px gray solid;
+
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(to bottom right,
+            rgb(88, 180, 255), cyan, white);
+    ;
+    border: none;
+
+}
+
+
+/* Password strength */
+.strength {
+    height: 5px;
+    background: #ddd;
+    margin-top: 5px;
+}
+
+.strength span {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: red;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    user-select: none;
+}
+
+@media (max-width: 500px) {}
