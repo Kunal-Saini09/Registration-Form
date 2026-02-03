@@ -10,7 +10,7 @@ password.addEventListener("input", () => {
     if (/[0-9]/.test(val)) strength++;
     if (/[^A-Za-z0-9]/.test(val)) strength++;
 
-    strengthBar.style.width = `${strength * 33}%`;
+    strengthBar.style.width = `${strength * 33.3}%`;
     strengthBar.style.background =
         strength === 3 ? "green" : strength === 2 ? "orange" : "red";
 });
